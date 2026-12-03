@@ -6,10 +6,10 @@
 
 Администрирование серверов и баз данных из одного приложения для Windows.
 
-[![Версия](https://img.shields.io/badge/версия-21.22-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.22)
-[![ОС](https://img.shields.io/badge/Windows-x64-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.22)
+[![Версия](https://img.shields.io/badge/версия-21.25-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.25)
+[![ОС](https://img.shields.io/badge/Windows-x64-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.25)
 
-[![Скачать ZIP](https://img.shields.io/badge/↓_Скачать_ZIP_для_Windows-21.22-15803d?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/download/v21.22/KA-Admin-Console-21.22.zip)
+[![Скачать ZIP](https://img.shields.io/badge/↓_Скачать_ZIP_для_Windows-21.25-15803d?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/download/v21.25/KA-Admin-Console-21.25.zip)
 
 [Все версии и изменения](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases)
 
@@ -37,6 +37,13 @@
 Для ИТС нужна ваша учётная запись с доступом к выбранному дистрибутиву; для серверных операций — соответствующие права.
 
 ## Что изменилось
+
+**21.25**
+
+- При добавлении ИБ из шаблона окно параметров закрывается после подтверждения. Журнал и отмена доступны в основной вкладке. Введённые параметры восстанавливаются при повторном открытии формы.
+- Существующую ИБ можно пересоздать вместе с её базой в СУБД и загрузить новый шаблон. Операция требует подтверждения.
+- При удалении из MSSQL или PostgreSQL база сначала удаляется в СУБД, затем убираются выбранные регистрации 1С.
+- Отображаемое имя новой службы 1С использует формат `1C Server | порт | версия`.
 
 **21.22**
 
