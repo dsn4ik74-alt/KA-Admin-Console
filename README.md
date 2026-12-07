@@ -6,10 +6,10 @@
 
 Администрирование серверов и баз данных из одного приложения для Windows.
 
-[![Версия](https://img.shields.io/badge/версия-21.35-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.35)
-[![ОС](https://img.shields.io/badge/Windows-x64-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.35)
+[![Версия](https://img.shields.io/badge/версия-21.36-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.36)
+[![ОС](https://img.shields.io/badge/Windows-x64-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.36)
 
-[![Скачать ZIP](https://img.shields.io/badge/↓_Скачать_ZIP_для_Windows-21.35-15803d?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/download/v21.35/KA-Admin-Console-21.35.zip)
+[![Скачать ZIP](https://img.shields.io/badge/↓_Скачать_ZIP_для_Windows-21.36-15803d?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/download/v21.36/KA-Admin-Console-21.36.zip)
 
 [Все версии и изменения](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases)
 
@@ -37,6 +37,13 @@
 Для ИТС нужна ваша учётная запись с доступом к выбранному дистрибутиву; для серверных операций — соответствующие права.
 
 ## Что изменилось
+
+**21.36**
+
+- В параметрах публикации IIS существующий пул можно выбрать из выпадающего списка или ввести имя вручную. Поля Apache скрываются при выборе IIS.
+- Команда «Преобразовать в приложение IIS…» выделяется серым, когда действие недоступно. В окне преобразования можно выбрать существующий пул.
+- В списке выбора ИБ рядом с именем каждой базы отображается адрес кластера с портом.
+- Основные действия различаются по цвету в светлой и тёмной темах. У «Избранного» жёлтая звезда, у прерывания и удаления красный акцент, у запуска зелёный, у обновления синий.
 
 **21.35**
 
