@@ -6,10 +6,10 @@
 
 Администрирование серверов и баз данных из одного приложения для Windows.
 
-[![Версия](https://img.shields.io/badge/версия-21.37-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.37)
-[![ОС](https://img.shields.io/badge/Windows-x64-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.37)
+[![Версия](https://img.shields.io/badge/версия-21.38-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.38)
+[![ОС](https://img.shields.io/badge/Windows-x64-4c8198?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.38)
 
-[![Скачать ZIP](https://img.shields.io/badge/↓_Скачать_ZIP_для_Windows-21.37-15803d?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/download/v21.37/KA-Admin-Console-21.37.zip)
+[![Скачать ZIP](https://img.shields.io/badge/↓_Скачать_ZIP_для_Windows-21.38-15803d?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/download/v21.38/KA-Admin-Console-21.38.zip)
 
 [Все версии и изменения](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases)
 
@@ -37,6 +37,13 @@
 Для ИТС нужна ваша учётная запись с доступом к выбранному дистрибутиву; для серверных операций — соответствующие права.
 
 ## Что изменилось
+
+**21.38**
+
+- При выборе Apache вкладки IIS скрываются. Действия над публикацией собраны в контекстном меню по правому клику.
+- Из «Обновление платформы» и «Публикация ИБ» можно переключить установленную версию расширения 1С в строке LoadModule Apache. Консоль сохраняет копию и проверяет конфигурацию перед перезагрузкой. При ошибке восстанавливается предыдущий файл.
+- Для стандартного сайта Apache на Linux каталог публикации по умолчанию — /var/www/<имя публикации>.
+- В установку платформы добавлены сохранение дистрибутива и интерактивный мастер. На Windows открывается MSI, для Linux RUN доступен текстовый мастер по SSH. Выбранные в консоли службы настраиваются после завершения мастера.
 
 **21.37**
 
