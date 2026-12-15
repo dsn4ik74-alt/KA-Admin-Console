@@ -6,10 +6,10 @@
 
 Администрирование серверов и баз данных из одного приложения для Windows.
 
-[![Версия](https://img.shields.io/badge/версия-21.41-255ed5?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.41)
-[![ОС](https://img.shields.io/badge/Windows-x64-255ed5?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.41)
+[![Версия](https://img.shields.io/badge/версия-21.42-255ed5?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.42)
+[![ОС](https://img.shields.io/badge/Windows-x64-255ed5?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.42)
 
-[![Скачать ZIP](https://img.shields.io/badge/↓_Скачать_ZIP_для_Windows-21.41-15803d?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/download/v21.41/KA-Admin-Console-21.41.zip)
+[![Скачать ZIP](https://img.shields.io/badge/↓_Скачать_ZIP_для_Windows-21.42-15803d?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/download/v21.42/KA-Admin-Console-21.42.zip)
 
 [Все версии и изменения](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases)
 
@@ -24,7 +24,7 @@
 2. Запустите EXE и подтвердите запрос прав администратора.
 3. Нажмите **Ctrl+K**, найдите нужное действие и укажите параметры подключения.
 
-Уже используете 21.40? Нажмите **«Обновления»** внизу слева. Для перехода с тестовой 21.40 скачайте ZIP и запустите стабильный EXE. Он откроет ваш обычный профиль.
+Уже используете 21.41? Нажмите **«Обновления»** внизу слева. Для перехода с тестовой 21.40 скачайте ZIP и запустите стабильный EXE. Он откроет ваш обычный профиль.
 
 ## Возможности
 
@@ -39,6 +39,12 @@
 Для ИТС нужна ваша учётная запись с доступом к выбранному дистрибутиву; для серверных операций — соответствующие права.
 
 ## Что изменилось
+
+**21.42**
+
+- Под шкалой бэкапа и восстановления появилась строка с объёмом выполненной работы и остатком. Данные обновляются отдельно для каждой вкладки и каждого этапа.
+- Для архивов PostgreSQL отображается примерное число обработанных и оставшихся таблиц или объектов. При создании копии также виден её текущий размер.
+- Для SQL и SQL.gz показывается, сколько уже прочитано и сколько осталось прочитать. Если сервер сообщает только процент выполнения, консоль показывает остаток в процентах.
 
 **21.41**
 
