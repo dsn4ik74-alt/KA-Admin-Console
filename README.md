@@ -6,10 +6,10 @@
 
 Администрирование серверов и баз данных из одного приложения для Windows.
 
-[![Версия](https://img.shields.io/badge/версия-21.40-255ed5?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.40)
-[![ОС](https://img.shields.io/badge/Windows-x64-255ed5?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.40)
+[![Версия](https://img.shields.io/badge/версия-21.41-255ed5?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.41)
+[![ОС](https://img.shields.io/badge/Windows-x64-255ed5?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/tag/v21.41)
 
-[![Скачать ZIP](https://img.shields.io/badge/↓_Скачать_ZIP_для_Windows-21.40-15803d?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/download/v21.40/KA-Admin-Console-21.40.zip)
+[![Скачать ZIP](https://img.shields.io/badge/↓_Скачать_ZIP_для_Windows-21.41-15803d?style=for-the-badge)](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases/download/v21.41/KA-Admin-Console-21.41.zip)
 
 [Все версии и изменения](https://github.com/dsn4ik74-alt/KA-Admin-Console/releases)
 
@@ -24,7 +24,7 @@
 2. Запустите EXE и подтвердите запрос прав администратора.
 3. Нажмите **Ctrl+K**, найдите нужное действие и укажите параметры подключения.
 
-Уже используете 21.39? Нажмите **«Обновления»** внизу слева. Для перехода с тестовой 21.40 скачайте ZIP и запустите стабильный EXE. Он откроет ваш обычный профиль.
+Уже используете 21.40? Нажмите **«Обновления»** внизу слева. Для перехода с тестовой 21.40 скачайте ZIP и запустите стабильный EXE. Он откроет ваш обычный профиль.
 
 ## Возможности
 
@@ -39,6 +39,14 @@
 Для ИТС нужна ваша учётная запись с доступом к выбранному дистрибутиву; для серверных операций — соответствующие права.
 
 ## Что изменилось
+
+**21.41**
+
+- В PostgreSQL выбор нескольких потоков автоматически включает каталог .pgdir в задачах «Бэкап» и «Бэкап + восстановление». При возврате к одному потоку восстанавливается предыдущий формат.
+- В журнале отображаются время выгрузки и проверки, а для параллельной выгрузки ещё и метка сеансов pg_dump для поиска в pg_stat_activity.
+- При удалении базы из MSSQL или PostgreSQL включите удаление регистрации 1С. Консоль сама загрузит список ИБ и предложит выбрать регистрации.
+- На вкладке «ИБ» команда «Удалить из кластера» теперь работает прямо в контекстном меню. Данные в СУБД сохраняются.
+- Ускорены поиск регистраций и сопоставление версий платформы в больших списках ИБ.
 
 **21.40**
 
